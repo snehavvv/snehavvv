@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi 👋, I'm Sneha Varghese
 
-<!--
-**snehavvv/snehavvv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student | Christ University
+📍 India  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 👯 Looking to collaborate on **Web Development Projects**
+- 💬 Ask me about **Java, Python, SQL**
+- ⚡ Fun fact: I love organizing tech events 🎤
+
+---
+
+## 🛠️ Tech Stack
+- Languages: Java, Python, SQL
+- Frontend: HTML, CSS, JavaScript, React
+- Backend: Node.js, FastAPI
+- Database: PostgreSQL, MySQL
+
+---
+
+## 📫 Connect with Me
+- LinkedIn: (https://www.linkedin.com/in/varghesesneha21/)
+- Email: (varghesesneha44@gmail.com)
+
+---
+
+## 📊 GitHub Stats
+![Sneha's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
